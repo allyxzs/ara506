@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Logo do ARA 506">
+<rect x="16" y="14" width="160" height="164" fill="#f7f3e3" stroke="#cbbf9d" stroke-width="3"/>
+<path d="M16 46h160M16 78h160M16 110h160M16 142h160M48 14v164M80 14v164M112 14v164M144 14v164" stroke="#b3c9d4" stroke-width="1.6"/>
+<path d="M52 104 a44 44 0 0 1 88 0 z" fill="#f2b705" stroke="#8a6d00" stroke-width="4"/>
+<rect x="86" y="52" width="20" height="54" rx="9" fill="#f7c948" stroke="#8a6d00" stroke-width="4"/>
+<rect x="34" y="102" width="124" height="14" rx="7" fill="#e0a400" stroke="#8a6d00" stroke-width="4"/>
+<path d="M66 84 a30 30 0 0 1 16-16" fill="none" stroke="#fff3c4" stroke-width="6" stroke-linecap="round"/>
+<rect x="16" y="148" width="160" height="30" fill="#f2b705" stroke="#8a6d00" stroke-width="3"/>
+<rect x="16" y="148" width="50" height="30" fill="#d96c27"/>
+<path d="M32 148v11M48 148v11M64 148v11M80 148v11M96 148v11M112 148v11M128 148v11M144 148v11M160 148v11" stroke="#5c4a00" stroke-width="2.4"/>
+<text x="96" y="140" text-anchor="middle" font-family="Courier New,monospace" font-size="21" font-weight="bold" fill="#23404f">506</text>
+</svg>
